@@ -1,0 +1,17 @@
+[project]
+name = "infra-geocv"
+version = "0.1.0"
+requires-python = "==3.11.15"
+dependencies = [
+    "geopandas",
+    "mlflow",
+    "odc-stac",
+    "pystac-client",
+    "rasterio",
+    "sahi",
+    "segmentation-models-pytorch",
+    "torch",
+    "torchgeo",
+    "ultralytics",
+    "xarray",
+]

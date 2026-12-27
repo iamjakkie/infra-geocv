@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
+
+# Local imagery, weights and experiment outputs
+data/
+datasets/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+runs/
+outputs/
+mlruns/
+mlartifacts/
+mlflow.db*
